@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/Crypted/bin/Debug
+/Crypted/obj/Debug
+/InvoiceCancellation/bin/Debug
+/InvoiceCancellation/obj/Debug

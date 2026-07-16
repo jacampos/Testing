@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Crypted", "Crypted\Crypted.csproj", "{0124DDC3-A26B-4422-888F-040942BEF8C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InvoiceCancellation", "InvoiceCancellation\InvoiceCancellation.csproj", "{D0BFF588-EF2D-48A7-B846-194A4D76517D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0124DDC3-A26B-4422-888F-040942BEF8C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0124DDC3-A26B-4422-888F-040942BEF8C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0124DDC3-A26B-4422-888F-040942BEF8C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0124DDC3-A26B-4422-888F-040942BEF8C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D0BFF588-EF2D-48A7-B846-194A4D76517D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0BFF588-EF2D-48A7-B846-194A4D76517D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0BFF588-EF2D-48A7-B846-194A4D76517D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0BFF588-EF2D-48A7-B846-194A4D76517D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0D6F9BDA-E8C1-424A-847D-21FF0F063E8B}
+	EndGlobalSection
+EndGlobal
